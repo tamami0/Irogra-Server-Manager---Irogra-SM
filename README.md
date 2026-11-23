@@ -1,10 +1,14 @@
+# Irogra Server Manager (Irogra SM)
+
+## 日本語 / Japanese
+
 **Minecraft Java Edition向けのWindows用サーバー管理アプリケーションです。**
 
 Irogra Server Manager（Irogra SM）は、Minecraftサーバーの構築・起動・停止・管理を、GUIから簡単に行うことを目的として開発されたソフトウェアです。
 
 WindowsのネイティブUIを採用し、サーバー管理に必要な機能を一つのアプリにまとめています。
 
-## 主な機能
+### 主な機能
 
 - Minecraft Java Editionサーバーの作成・起動・停止
 - 複数サーバーの管理
@@ -22,7 +26,7 @@ WindowsのネイティブUIを採用し、サーバー管理に必要な機能�
 - Discord Bot「Tmino」との連携（tamami専用）
 - Minecraft Java EditionのVanillaクライアント起動機能（デバッグ機能）などなど。
 
-## 対応OS
+### 対応OS
 
 | **対応OS** | **UI** |
 | --- | --- |
@@ -47,7 +51,7 @@ Windows 7版はレガシー環境向けに提供しています。
 
 ポータブル版を利用する場合は、使用しているWindowsのバージョンに合ったファイルを選択してください。
 
-## 注意事項
+### 注意事項
 
 - 本ソフトウェアは非公式のMinecraft関連ツールです。
 - Mojang StudiosおよびMicrosoftの公式製品ではありません。
@@ -60,8 +64,82 @@ Windows 7版はレガシー環境向けに提供しています。
 - Windows 7版は現在Build 11.1であり、Build 12.0の新機能・改善は反映されていません。
 - Build 11.0以前のビルドは配布しておりません。
 
-## 開発・配布について
+### 開発・配布について
 
 本リポジトリは、Irogra Server Managerのリリースファイルを配布するためのものです。
 
 アプリケーションのソースコードは公開していません。
+
+---
+
+## English
+
+*This English translation was created using ChatGPT.*
+
+**A Windows server management application for Minecraft Java Edition.**
+
+Irogra Server Manager (Irogra SM) is software designed to make creating, starting, stopping, and managing Minecraft servers easy through a graphical user interface (GUI).
+
+It uses native Windows UI technologies and brings essential server management features together in a single application.
+
+### Main Features
+
+- Create, start, and stop Minecraft Java Edition servers
+- Manage multiple servers
+- Configure server settings and manage worlds
+- Manage multiple worlds (Beta)
+- Monitor CPU and RAM usage for individual servers
+- Server console and log viewer
+- Search, install, and manage mods, plugins, and datapacks
+- Download files from Modrinth
+- Check compatibility with Minecraft versions and mod loaders
+- Update and remove installed files
+- Install and manage Java
+- Switch between Japanese and English interfaces
+- Switch between Windows 7 / 8 / 8.1 / 10 / 11-style UI designs (available in certain editions)
+- Discord Bot "Tmino" integration (exclusive to tamami)
+- Minecraft Java Edition Vanilla client launcher (debugging feature), and more.
+
+### Supported Operating Systems
+
+| **Supported OS** | **UI** |
+| --- | --- |
+| Windows 10 / 11 | WinUI 3 |
+| Windows 8 / 8.1 | WPF / Metro UI |
+| Windows 7 | WPF |
+
+The Windows 10 / 11 edition uses a native Windows design featuring Acrylic and Mica effects.
+
+The Windows 8 / 8.1 editions use a Metro-style interface.
+
+The Windows 7 edition is provided for legacy environments.
+
+Distribution formats:
+
+- **Setup.exe** — Unified installer supporting multiple editions
+- **Portable.zip** — Portable version that does not require installation (separate files for each edition)
+
+**All available versions can be downloaded from GitHub Releases.**
+
+The unified installer automatically selects the recommended edition based on your Windows version. It also supports installing multiple editions simultaneously.
+
+If you use a portable version, select the file that matches your Windows version.
+
+### Important Notes
+
+- This software is an unofficial Minecraft-related tool.
+- It is not an official product of Mojang Studios or Microsoft.
+- Some server or mod configurations may not work correctly.
+- The multiple-world management feature is currently in Beta.
+- Discord integration is exclusive to tamami and is not available to general users.
+- Regularly back up important server data.
+- Windows 7 / 8 / 8.1 are no longer supported by Microsoft. Be aware of potential security risks when using these operating systems.
+- Updates for the Windows 7 edition are released irregularly.
+- The Windows 7 edition is currently at Build 11.1. New features and improvements introduced in Build 12.0 are not included.
+- Builds prior to Build 11.0 are not distributed.
+
+### Development and Distribution
+
+This repository is used to distribute release files for Irogra Server Manager.
+
+The application's source code is not publicly available.

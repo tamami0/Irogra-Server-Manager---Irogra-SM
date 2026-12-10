@@ -34,7 +34,7 @@ Minecraft Java Editionのサーバーを、画面の操作で作成・管理で�
 | CPU・RAM監視 | ○ | ○ | × |
 | 過去ログのドラッグコピー | ○ | ○ | × |
 | Modの一括更新・版の選択 | ○ | × | × |
-| 再起動なしのワールド移動（Beta） | ○ | × | — |
+| 再起動なしのワールド移動（Beta） | ○ | × | × |
 | CurseForgeワールドのアプリ内検索（APIキー要） | ○ | × | ○ |
 
 「—」は未対応または未確認です。
@@ -109,7 +109,7 @@ A Windows app for creating and managing Minecraft Java Edition servers through a
 | CPU / RAM monitor | Yes | Yes | No |
 | Drag to copy past logs | Yes | Yes | No |
 | Bulk mod update, version choice | Yes | No | No |
-| World travel without restart (Beta) | Yes | No | — |
+| World travel without restart (Beta) | Yes | No | No |
 | In-app CurseForge world search (API key) | Yes | No | Yes |
 
 "—" means not supported or not confirmed.

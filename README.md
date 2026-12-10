@@ -1,145 +1,146 @@
 # Irogra Server Manager (Irogra SM)
 
-## 日本語 / Japanese
+[日本語](#日本語) | [English](#english)
 
-**Minecraft Java Edition向けのWindows用サーバー管理アプリケーションです。**
+## 日本語
 
-Irogra Server Manager（Irogra SM）は、Minecraftサーバーの構築・起動・停止・管理を、GUIから簡単に行うことを目的として開発されたソフトウェアです。
+Minecraft Java Editionのサーバーを、画面の操作で作成・管理できるWindows用アプリです。
+サーバーの作成、Javaの準備、Modの追加、ワールドの切り替えまで、このアプリ1つでできます。
 
-WindowsのネイティブUIを採用し、サーバー管理に必要な機能を一つのアプリにまとめています。
+**[ダウンロードはこちら（GitHub Releases）](https://github.com/tamami0/Irogra-Server-Manager---Irogra-SM/releases)**
+
+- **Setup.exe**：インストーラー版。お使いのWindowsに合う版が自動で選ばれます
+- **Portable.zip**：インストール不要。Windowsの版に合うファイルを選び、すべて展開して使ってください
 
 ### 主な機能
 
-- Minecraft Java Editionサーバーの作成・起動・停止
-- 複数サーバーの管理
-- サーバー設定・ワールド管理
-- 複数ワールドの管理（Beta）
-- サーバーごとのCPU・RAM使用状況の監視
-- サーバーコンソール・ログ表示
-- Mod・プラグイン・データパックの検索・導入・管理
-- Modrinthからのファイル取得
-- 対応バージョン・Modローダーの互換性チェック
-- インストール済みファイルの更新・削除
-- Javaのインストール・管理
-- 日本語・英語のUI切り替え
-- Windows 7 / 8 / 8.1 / 10 / 11風のUIデザイン切り替え（一部エディション）
-- Discord Bot「Tmino」との連携（tamami専用）
-- Minecraft Java EditionのVanillaクライアント起動機能（デバッグ機能）などなど。
+- **サーバー作成**：Vanilla / Fabric / Forge / NeoForge / Spigot / Paper / Youer / Taiyitist / Mohist
+- **取り込み**：今あるサーバーフォルダーをドラッグ＆ドロップ
+- **起動・停止**：複数サーバーの一括操作、色分けコンソール、コマンド候補
+- **Java**：必要なJavaの自動取得、メモリ設定
+- **Mod・プラグイン・データパック**：検索と導入、前提Modの取得
+- **ワールド管理**：作成、切り替え、取り込み、保管、削除
+- **ワールド設定**：server.propertiesの編集と自動保存
+- **プレイヤー管理**：OP、ホワイトリスト、キック、BAN
+- **公開の手助け**：IPとポートのコピー、ファイアウォール許可、UPnPでのポート開放
 
-### 対応OS
+### 対応OSと版ごとの違い
 
-| **対応OS** | **UI** |
-| --- | --- |
-| Windows 10 / 11 | WinUI 3 |
-| Windows 8 / 8.1 | WPF / Metro UI |
-| Windows 7 | WPF |
+| | Windows 10 / 11 | Windows 8 / 8.1（先行版） | Windows 7 |
+| --- | --- | --- | --- |
+| ビルド | 12.0 | 12.0 | 11.1 |
+| 画面 | WinUI 3 | WPF（Metro風） | WPF |
+| 必要なもの | — | .NET Framework 4.6.1（8）/ 4.8（8.1） | SP1 64bit、.NET Framework 4.8 |
+| CPU・RAM監視 | ○ | ○ | — |
+| 過去ログのドラッグコピー | ○ | ○ | × |
+| Modの一括更新・版の選択 | ○ | × | × |
+| 再起動なしのワールド移動（Beta） | ○ | × | — |
+| CurseForgeワールドのアプリ内検索（APIキー要） | ○ | × | ○ |
 
-Windows 10 / 11版では、AcrylicやMicaを活用したWindowsネイティブデザインを採用しています。
+「—」は未対応または未確認です。
 
-Windows 8 / 8.1版では、Metro UIを採用しています。
+Windows 10 / 11版は、Windows 7 / 8 / 10 / 11風のデザインと、日本語・英語・関西弁の表記を選べます。
 
-Windows 7版はレガシー環境向けに提供しています。
+> **Windows 7 / 8 / 8.1版は、実機での動作確認をしていません。**
+> これらのOSはサポートが終了しています。また、新しいMinecraftやJavaは動かないことがあります。
 
-配布形式：
+### 動作確認用のクライアント起動（Windows 10 / 11版）
 
-- **Setup.exe** — 複数エディション対応の統合インストーラー版
-- **Portable.zip** — インストール不要のポータブル版（エディション別）
+サーバーの動作確認用に、Minecraftを起動できます。画面右下のビルド番号を7回クリックすると表示されます。
+起動には、**Minecraft Java Editionを購入済みのMicrosoftアカウント**でのサインインが必要です。
 
-**各バージョンはGitHub Releasesからダウンロードできます。**
+### 使う前に知っておいてほしいこと
 
-統合インストーラーでは、使用しているWindowsのバージョンに合わせて推奨エディションが自動選択されます。複数エディションの同時インストールにも対応しています。
+- **自動バックアップ機能はありません。** 大切なデータは定期的にコピーしてください
+- 初回起動時に、Minecraft EULAへの同意が必要です
+- Paperを使うには、設定で自分の連絡先（URLかメール）の入力が必要です
+- ポート開放をしても、回線やルーターによっては外部から接続できないことがあります
+- Modやサーバーの組み合わせによっては、正常に動かないことがあります
+- Windows 10 / 11版は、デザインや表記を何度も切り替えるとメモリ使用量が増えることがあります（調査中）
 
-ポータブル版を利用する場合は、使用しているWindowsのバージョンに合ったファイルを選択してください。
+### 通信とデータ保存
 
-### 注意事項
+使う機能に応じて、次のサービスに接続します。
 
-- 本ソフトウェアは非公式のMinecraft関連ツールです。
-- Mojang StudiosおよびMicrosoftの公式製品ではありません。
-- サーバーやModの構成によっては、正常に動作しない場合があります。
-- 複数ワールド管理機能はBeta版です。
-- Discord連携機能はtamami専用であり、一般ユーザーは利用できません。
-- 重要なサーバーデータは定期的にバックアップしてください。
-- Windows 7 / 8 / 8.1はMicrosoftのサポートが終了しているため、利用時にはセキュリティ上のリスクに注意してください。
-- Windows 7版のアップデートは不定期に行います。
-- Windows 7版は現在Build 11.1であり、Build 12.0の新機能・改善は反映されていません。
-- Build 11.0以前のビルドは配布しておりません。
+- Mojang、Fabric、Forge、NeoForge、Paper、Spigot、MohistMC、GitHub（サーバー本体の取得）
+- Adoptium、BellSoft（Javaの取得）
+- Modrinth、Hangar、CurseForge（Mod・プラグイン・ワールド）
+- api.ipify.org（グローバルIPの確認）
+- Microsoft、Xbox（クライアント起動のサインイン）
 
-### 開発・配布について
+設定は `%LOCALAPPDATA%` 内の `IrograSM`（Windows 8は`IrograSM.Win8`、8.1は`IrograSM.Win81`、7は`SerManager.Win7`）に保存します。
 
-本リポジトリは、Irogra Server Managerのリリースファイルを配布するためのものです。
+### 注意
 
-アプリケーションのソースコードは公開していません。
+- Mojang Studios、Microsoftとは関係のない非公式ツールです
+- このリポジトリは配布用です。ソースコードは公開していません
+- Discord Bot連携は開発者専用の機能です
 
 ---
 
 ## English
 
-*This English translation was created using ChatGPT.*
+A Windows app for creating and managing Minecraft Java Edition servers through a graphical interface.
 
-**A Windows server management application for Minecraft Java Edition.**
+**[Download from GitHub Releases](https://github.com/tamami0/Irogra-Server-Manager---Irogra-SM/releases)**
 
-Irogra Server Manager (Irogra SM) is software designed to make creating, starting, stopping, and managing Minecraft servers easy through a graphical user interface (GUI).
+- **Setup.exe**: Installer. Recommends the edition for your version of Windows
+- **Portable.zip**: No installation. Pick the file for your Windows version and extract everything
 
-It uses native Windows UI technologies and brings essential server management features together in a single application.
+### Features
 
-### Main Features
+- **Server types**: Vanilla / Fabric / Forge / NeoForge / Spigot / Paper / Youer / Taiyitist / Mohist
+- **Import**: Drag and drop an existing server folder
+- **Control**: Start and stop multiple servers, colored console, command suggestions
+- **Java**: Automatic download and memory settings
+- **Mods, plugins, datapacks**: Search and install, including required mods
+- **Worlds**: Create, switch, import, store and delete
+- **Settings**: Edit server.properties with auto-save
+- **Players**: OP, whitelist, kick and ban
+- **Going online**: Copy IP and port, firewall rule, UPnP port forwarding
 
-- Create, start, and stop Minecraft Java Edition servers
-- Manage multiple servers
-- Configure server settings and manage worlds
-- Manage multiple worlds (Beta)
-- Monitor CPU and RAM usage for individual servers
-- Server console and log viewer
-- Search, install, and manage mods, plugins, and datapacks
-- Download files from Modrinth
-- Check compatibility with Minecraft versions and mod loaders
-- Update and remove installed files
-- Install and manage Java
-- Switch between Japanese and English interfaces
-- Switch between Windows 7 / 8 / 8.1 / 10 / 11-style UI designs (available in certain editions)
-- Discord Bot "Tmino" integration (exclusive to tamami)
-- Minecraft Java Edition Vanilla client launcher (debugging feature), and more.
+### Editions
 
-### Supported Operating Systems
+| | Windows 10 / 11 | Windows 8 / 8.1 (early version) | Windows 7 |
+| --- | --- | --- | --- |
+| Build | 12.0 | 12.0 | 11.1 |
+| UI | WinUI 3 | WPF (Metro style) | WPF |
+| Requirements | — | .NET Framework 4.6.1 (8) / 4.8 (8.1) | SP1 64-bit, .NET Framework 4.8 |
+| CPU / RAM monitor | Yes | Yes | — |
+| Drag to copy past logs | Yes | Yes | No |
+| Bulk mod update, version choice | Yes | No | No |
+| World travel without restart (Beta) | Yes | No | — |
+| In-app CurseForge world search (API key) | Yes | No | Yes |
 
-| **Supported OS** | **UI** |
-| --- | --- |
-| Windows 10 / 11 | WinUI 3 |
-| Windows 8 / 8.1 | WPF / Metro UI |
-| Windows 7 | WPF |
+"—" means not supported or not confirmed.
 
-The Windows 10 / 11 edition uses a native Windows design featuring Acrylic and Mica effects.
+The Windows 10 / 11 edition offers Windows 7 / 8 / 10 / 11-style designs, with Japanese, Kansai dialect and English.
 
-The Windows 8 / 8.1 editions use a Metro-style interface.
+> **The Windows 7 / 8 / 8.1 editions have not been tested on real hardware.**
+> These systems are out of support, and newer Minecraft or Java versions may not run on them.
 
-The Windows 7 edition is provided for legacy environments.
+### Test client launcher (Windows 10 / 11)
 
-Distribution formats:
+Launches Minecraft to check your server. Click the build number seven times to show it.
+It requires signing in with a **Microsoft account that owns Minecraft: Java Edition**.
 
-- **Setup.exe** — Unified installer supporting multiple editions
-- **Portable.zip** — Portable version that does not require installation (separate files for each edition)
+### Before you use it
 
-**All available versions can be downloaded from GitHub Releases.**
+- **There is no automatic backup.** Copy important data regularly
+- You must accept the Minecraft EULA on first launch
+- Paper requires your own contact (URL or email) in Settings
+- Port forwarding may not work with every router or provider
+- Some mod and server combinations may not work
+- On Windows 10 / 11, memory use may grow after repeatedly switching design or language (under investigation)
 
-The unified installer automatically selects the recommended edition based on your Windows version. It also supports installing multiple editions simultaneously.
+### Network access and data
 
-If you use a portable version, select the file that matches your Windows version.
+Depending on the features you use, the app connects to Mojang, Fabric, Forge, NeoForge, Paper, Spigot, MohistMC, GitHub, Adoptium, BellSoft, Modrinth, Hangar, CurseForge, api.ipify.org, Microsoft and Xbox.
 
-### Important Notes
+Settings are stored under `%LOCALAPPDATA%` in `IrograSM` (`IrograSM.Win8`, `IrograSM.Win81` or `SerManager.Win7` for older editions).
 
-- This software is an unofficial Minecraft-related tool.
-- It is not an official product of Mojang Studios or Microsoft.
-- Some server or mod configurations may not work correctly.
-- The multiple-world management feature is currently in Beta.
-- Discord integration is exclusive to tamami and is not available to general users.
-- Regularly back up important server data.
-- Windows 7 / 8 / 8.1 are no longer supported by Microsoft. Be aware of potential security risks when using these operating systems.
-- Updates for the Windows 7 edition are released irregularly.
-- The Windows 7 edition is currently at Build 11.1. New features and improvements introduced in Build 12.0 are not included.
-- Builds prior to Build 11.0 are not distributed.
+### Notes
 
-### Development and Distribution
-
-This repository is used to distribute release files for Irogra Server Manager.
-
-The application's source code is not publicly available.
+- Unofficial tool, not affiliated with Mojang Studios or Microsoft
+- This repository is for distribution only. The source code is not public
+- Discord Bot integration is for the developer only

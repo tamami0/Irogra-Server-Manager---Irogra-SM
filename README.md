@@ -12,6 +12,36 @@ Minecraft Java Editionのサーバーを、画面の操作で作成・管理で�
 - **Setup.exe**：インストーラー版。お使いのWindowsに合う版が自動で選ばれます
 - **Portable.zip**：インストール不要。Windowsの版に合うファイルを選び、すべて展開して使ってください
 
+### 画面
+
+**コンソール**
+
+![コンソール](screenshots/console.png)
+
+**Mod・プラグイン・データパックの検索**
+
+![Mod・プラグイン・データパックの検索](screenshots/mods.png)
+
+**ワールド管理**
+
+![ワールド管理](screenshots/worlds.png)
+
+**プレイヤー管理**
+
+![プレイヤー管理](screenshots/players.png)
+
+**ワールド設定**
+
+![ワールド設定](screenshots/world-settings.png)
+
+**アプリの設定**
+
+![アプリの設定](screenshots/settings.png)
+
+**ポート開放**
+
+![ポート開放](screenshots/port.png)
+
 ### 主な機能
 
 - **サーバー作成**：Vanilla / Fabric / Forge / NeoForge / Spigot / Paper / Youer / Taiyitist / Mohist
@@ -31,18 +61,19 @@ Minecraft Java Editionのサーバーを、画面の操作で作成・管理で�
 | ビルド | 12.0 | 12.0 | 11.1 |
 | 画面 | WinUI 3 | WPF（Metro風） | WPF |
 | 必要なもの | — | .NET Framework 4.6.1（8）/ 4.8（8.1） | SP1 64bit、.NET Framework 4.8 |
-| CPU・RAM監視 | ○ | ○ | × |
+| CPU・RAM監視 | ○ | ○ | — |
 | 過去ログのドラッグコピー | ○ | ○ | × |
 | Modの一括更新・版の選択 | ○ | × | × |
-| 再起動なしのワールド移動（Beta） | ○ | × | × |
+| 再起動なしのワールド移動（Beta） | ○ | × | — |
 | CurseForgeワールドのアプリ内検索（APIキー要） | ○ | × | ○ |
 
 「—」は未対応または未確認です。
 
 Windows 10 / 11版は、Windows 7 / 8 / 10 / 11風のデザインと、日本語・英語・関西弁の表記を選べます。
 
-> **Windows 7 / 8 / 8.1版は、実機での動作確認をしていません。**
-> これらのOSはサポートが終了しています。また、新しいMinecraftやJavaは動かないことがあります。
+> Windows 7版は動作確認済みです。**Windows 8 / 8.1版は、実機での動作確認をしていません。**
+> Windows 7 / 8 / 8.1 / 10は、Microsoftの通常サポートが終了しています。Windows 10は、拡張セキュリティ更新プログラム（ESU）に登録した場合のみ、2027年10月12日まで個人向けのセキュリティ更新を受けられます。
+> 古いOSでは、新しいMinecraftやJavaが動かないことがあります。
 
 ### 動作確認用のクライアント起動（Windows 10 / 11版）
 
@@ -51,6 +82,7 @@ Windows 10 / 11版は、Windows 7 / 8 / 10 / 11風のデザインと、日本語
 
 ### 使う前に知っておいてほしいこと
 
+- **個人開発のため、更新の頻度は低めです**
 - **自動バックアップ機能はありません。** 大切なデータは定期的にコピーしてください
 - 初回起動時に、Minecraft EULAへの同意が必要です
 - Paperを使うには、設定で自分の連絡先（URLかメール）の入力が必要です
@@ -87,6 +119,38 @@ A Windows app for creating and managing Minecraft Java Edition servers through a
 - **Setup.exe**: Installer. Recommends the edition for your version of Windows
 - **Portable.zip**: No installation. Pick the file for your Windows version and extract everything
 
+### Screenshots
+
+The screenshots show the Japanese interface of the Windows 10 / 11 edition.
+
+**Console**
+
+![Console](screenshots/console.png)
+
+**Mod, plugin and datapack search**
+
+![Mod, plugin and datapack search](screenshots/mods.png)
+
+**World management**
+
+![World management](screenshots/worlds.png)
+
+**Players**
+
+![Players](screenshots/players.png)
+
+**World settings**
+
+![World settings](screenshots/world-settings.png)
+
+**App settings**
+
+![App settings](screenshots/settings.png)
+
+**Port forwarding**
+
+![Port forwarding](screenshots/port.png)
+
 ### Features
 
 - **Server types**: Vanilla / Fabric / Forge / NeoForge / Spigot / Paper / Youer / Taiyitist / Mohist
@@ -106,18 +170,19 @@ A Windows app for creating and managing Minecraft Java Edition servers through a
 | Build | 12.0 | 12.0 | 11.1 |
 | UI | WinUI 3 | WPF (Metro style) | WPF |
 | Requirements | — | .NET Framework 4.6.1 (8) / 4.8 (8.1) | SP1 64-bit, .NET Framework 4.8 |
-| CPU / RAM monitor | Yes | Yes | No |
+| CPU / RAM monitor | Yes | Yes | — |
 | Drag to copy past logs | Yes | Yes | No |
 | Bulk mod update, version choice | Yes | No | No |
-| World travel without restart (Beta) | Yes | No | No |
+| World travel without restart (Beta) | Yes | No | — |
 | In-app CurseForge world search (API key) | Yes | No | Yes |
 
 "—" means not supported or not confirmed.
 
 The Windows 10 / 11 edition offers Windows 7 / 8 / 10 / 11-style designs, with Japanese, Kansai dialect and English.
 
-> **The Windows 7 / 8 / 8.1 editions have not been tested on real hardware.**
-> These systems are out of support, and newer Minecraft or Java versions may not run on them.
+> The Windows 7 edition has been tested. **The Windows 8 / 8.1 editions have not been tested on real hardware.**
+> Microsoft has ended regular support for Windows 7, 8, 8.1 and 10. Windows 10 PCs enrolled in Extended Security Updates (ESU) get consumer security updates until October 12, 2027.
+> Newer Minecraft or Java versions may not run on older systems.
 
 ### Test client launcher (Windows 10 / 11)
 
@@ -126,6 +191,7 @@ It requires signing in with a **Microsoft account that owns Minecraft: Java Edit
 
 ### Before you use it
 
+- **This is a one-person project, so updates are infrequent**
 - **There is no automatic backup.** Copy important data regularly
 - You must accept the Minecraft EULA on first launch
 - Paper requires your own contact (URL or email) in Settings

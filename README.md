@@ -89,6 +89,12 @@ Windows 10 / 11版は、Windows 7 / 8 / 10 / 11風のデザインと、日本語
 - ポート開放をしても、回線やルーターによっては外部から接続できないことがあります
 - Modやサーバーの組み合わせによっては、正常に動かないことがあります
 
+### 免責事項
+
+本ソフトの使用によって起きた問題や損害（ワールドデータの消失、PCやネットワークの不具合など）について、作者は法令で認められる範囲で責任を負わず、一切の保証をしません。自己責任でご利用ください。
+
+本ソフトは署名していないため、起動時にWindowsの警告（SmartScreen）が出ることがあります。必ずこのGitHubのReleasesから入手してください。
+
 ### 既知の問題
 
 - Windows 10 / 7風のデザインで、ワールド設定の一覧表示が右に寄ります
@@ -207,6 +213,12 @@ It requires signing in with a **Microsoft account that owns Minecraft: Java Edit
 - Paper requires your own contact (URL or email) in Settings
 - Port forwarding may not work with every router or provider
 - Some mod and server combinations may not work
+
+### Disclaimer
+
+This software comes with no warranty. To the extent permitted by law, the author is not liable for any problem or damage arising from its use, including loss of world data or trouble with your PC or network. Use it at your own risk.
+
+The software is not code-signed, so Windows may show a SmartScreen warning when you run it. Be sure to download it only from the Releases page of this repository.
 
 ### Known issues
 

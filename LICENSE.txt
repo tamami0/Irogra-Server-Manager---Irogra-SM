@@ -1,0 +1,20 @@
+Irogra Server Manager
+Copyright (c) 2026 tamami. All rights reserved.
+
+【利用条件】
+1. 本ソフトウェアは無料で利用できます。
+2. 作者の許可なく、再配布、改変、販売、逆コンパイル・逆アセンブルをすることはできません。
+   ただし、法令で認められる場合を除きます。紹介する場合は、GitHubの配布ページへのリンクを使ってください。
+3. 本ソフトウェアは現状のまま提供し、動作を保証しません。利用によって生じた損害（ワールドデータの消失を含む）について、
+   作者は法令で認められる範囲で責任を負いません。
+4. 同梱する第三者のソフトウェアには、それぞれのライセンスが適用されます。この条件はそれらを制限しません。
+   各ライセンス文は、配布ファイル内の licenses フォルダーを確認してください。
+
+[Terms of Use]
+1. This software is free to use.
+2. Without the author's permission, you may not redistribute, modify, sell, decompile or disassemble it,
+   except where the law allows. To share it, please link to the GitHub download page.
+3. The software is provided "as is", without warranty. To the extent permitted by law, the author is not liable
+   for any damage arising from its use, including loss of world data.
+4. Third-party software included with this application is covered by its own licenses, which these terms do not limit.
+   See the licenses folder in the distributed files.

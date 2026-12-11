@@ -12,7 +12,7 @@ Minecraft Java Editionのサーバーを、画面の操作で作成・管理で�
 - **Setup.exe**：インストーラー版。お使いのWindowsに合う版が自動で選ばれます
 - **Portable.zip**：インストール不要。Windowsの版に合うファイルを選び、すべて展開して使ってください
 
-### スクリーンショト
+### 画面
 
 **コンソール**
 
@@ -59,12 +59,12 @@ Minecraft Java Editionのサーバーを、画面の操作で作成・管理で�
 | | Windows 10 / 11 | Windows 8 / 8.1（先行版） | Windows 7 |
 | --- | --- | --- | --- |
 | ビルド | 12.0 | 12.0 | 11.1 |
-| UI | WinUI 3 | WPF（Metro風） | WPF |
+| 画面 | WinUI 3 | WPF（Metro風） | WPF |
 | 必要なもの | — | .NET Framework 4.6.1（8）/ 4.8（8.1） | SP1 64bit、.NET Framework 4.8 |
-| CPU・RAM監視 | ○ | ○ | × |
+| CPU・RAM監視 | ○ | ○ | — |
 | 過去ログのドラッグコピー | ○ | ○ | × |
 | Modの一括更新・版の選択 | ○ | × | × |
-| 再起動なしのワールド移動（Beta） | ○ | × | × |
+| 再起動なしのワールド移動（Beta） | ○ | × | — |
 | CurseForgeワールドのアプリ内検索（APIキー要） | ○ | × | ○ |
 
 「—」は未対応または未確認です。
@@ -88,7 +88,11 @@ Windows 10 / 11版は、Windows 7 / 8 / 10 / 11風のデザインと、日本語
 - Paperを使うには、設定で自分の連絡先（URLかメール）の入力が必要です
 - ポート開放をしても、回線やルーターによっては外部から接続できないことがあります
 - Modやサーバーの組み合わせによっては、正常に動かないことがあります
-- Windows 10 / 11版は、デザインや表記を何度も切り替えるとメモリ使用量が増えることがあります（調査中）
+
+### 既知の問題
+
+- Windows 10 / 7風のデザインで、ワールド設定の一覧表示が右に寄ります
+- Windows 10 / 11版で、デザインや表記を何度も切り替えるとメモリ使用量が増えることがあります（調査中）
 
 ### 通信とデータ保存
 
@@ -170,10 +174,10 @@ The screenshots show the Japanese interface of the Windows 10 / 11 edition.
 | Build | 12.0 | 12.0 | 11.1 |
 | UI | WinUI 3 | WPF (Metro style) | WPF |
 | Requirements | — | .NET Framework 4.6.1 (8) / 4.8 (8.1) | SP1 64-bit, .NET Framework 4.8 |
-| CPU / RAM monitor | Yes | Yes | No |
+| CPU / RAM monitor | Yes | Yes | — |
 | Drag to copy past logs | Yes | Yes | No |
 | Bulk mod update, version choice | Yes | No | No |
-| World travel without restart (Beta) | Yes | No | No |
+| World travel without restart (Beta) | Yes | No | — |
 | In-app CurseForge world search (API key) | Yes | No | Yes |
 
 "—" means not supported or not confirmed.
@@ -197,7 +201,11 @@ It requires signing in with a **Microsoft account that owns Minecraft: Java Edit
 - Paper requires your own contact (URL or email) in Settings
 - Port forwarding may not work with every router or provider
 - Some mod and server combinations may not work
-- On Windows 10 / 11, memory use may grow after repeatedly switching design or language (under investigation)
+
+### Known issues
+
+- With the Windows 10 and Windows 7 designs, the World settings list is shifted to the right
+- In the Windows 10 / 11 edition, memory use may grow after repeatedly switching design or language (under investigation)
 
 ### Network access and data
 

@@ -61,10 +61,10 @@ Minecraft Java Editionのサーバーを、画面の操作で作成・管理で�
 | ビルド | 12.0 | 12.0 | 11.1 |
 | 画面 | WinUI 3 | WPF（Metro風） | WPF |
 | 必要なもの | — | .NET Framework 4.6.1（8）/ 4.8（8.1） | SP1 64bit、.NET Framework 4.8 |
-| CPU・RAM監視 | ○ | ○ | — |
+| CPU・RAM監視 | ○ | ○ | × |
 | 過去ログのドラッグコピー | ○ | ○ | × |
 | Modの一括更新・版の選択 | ○ | × | × |
-| 再起動なしのワールド移動（Beta） | ○ | × | — |
+| 再起動なしのワールド移動（Beta） | ○ | × | × |
 | CurseForgeワールドのアプリ内検索（APIキー要） | ○ | × | ○ |
 
 「—」は未対応または未確認です。
@@ -174,10 +174,10 @@ The screenshots show the Japanese interface of the Windows 10 / 11 edition.
 | Build | 12.0 | 12.0 | 11.1 |
 | UI | WinUI 3 | WPF (Metro style) | WPF |
 | Requirements | — | .NET Framework 4.6.1 (8) / 4.8 (8.1) | SP1 64-bit, .NET Framework 4.8 |
-| CPU / RAM monitor | Yes | Yes | — |
+| CPU / RAM monitor | Yes | Yes | No |
 | Drag to copy past logs | Yes | Yes | No |
 | Bulk mod update, version choice | Yes | No | No |
-| World travel without restart (Beta) | Yes | No | — |
+| World travel without restart (Beta) | Yes | No | No |
 | In-app CurseForge world search (API key) | Yes | No | Yes |
 
 "—" means not supported or not confirmed.

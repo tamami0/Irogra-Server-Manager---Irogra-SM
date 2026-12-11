@@ -61,10 +61,10 @@ Minecraft Java Editionのサーバーを、画面の操作で作成・管理で�
 | ビルド | 12.0 | 12.0 | 11.1 |
 | 画面 | WinUI 3 | WPF（Metro風） | WPF |
 | 必要なもの | — | .NET Framework 4.6.1（8）/ 4.8（8.1） | SP1 64bit、.NET Framework 4.8 |
-| CPU・RAM監視 | ○ | ○ | × |
+| CPU・RAM監視 | ○ | ○ | — |
 | 過去ログのドラッグコピー | ○ | ○ | × |
 | Modの一括更新・版の選択 | ○ | × | × |
-| 再起動なしのワールド移動（Beta） | ○ | × | × |
+| 再起動なしのワールド移動（Beta） | ○ | × | — |
 | CurseForgeワールドのアプリ内検索（APIキー要） | ○ | × | ○ |
 
 「—」は未対応または未確認です。
@@ -111,6 +111,12 @@ Windows 10 / 11版は、Windows 7 / 8 / 10 / 11風のデザインと、日本語
 - Mojang Studios、Microsoftとは関係のない非公式ツールです
 - このリポジトリは配布用です。ソースコードは公開していません
 - Discord Bot連携は開発者専用の機能です
+
+### ライセンス
+
+© 2026 tamami. All rights reserved.
+無料で利用できますが、無断での再配布・改変・販売は禁止です。詳しくは [LICENSE.txt](LICENSE.txt) をご覧ください。
+CmlLib、SharpZipLib、LZMA、Windows App SDK、.NETなどの第三者ソフトウェアは、それぞれのライセンスに従います（配布ファイル内の `licenses` フォルダー）。
 
 ---
 
@@ -174,10 +180,10 @@ The screenshots show the Japanese interface of the Windows 10 / 11 edition.
 | Build | 12.0 | 12.0 | 11.1 |
 | UI | WinUI 3 | WPF (Metro style) | WPF |
 | Requirements | — | .NET Framework 4.6.1 (8) / 4.8 (8.1) | SP1 64-bit, .NET Framework 4.8 |
-| CPU / RAM monitor | Yes | Yes | No |
+| CPU / RAM monitor | Yes | Yes | — |
 | Drag to copy past logs | Yes | Yes | No |
 | Bulk mod update, version choice | Yes | No | No |
-| World travel without restart (Beta) | Yes | No | No |
+| World travel without restart (Beta) | Yes | No | — |
 | In-app CurseForge world search (API key) | Yes | No | Yes |
 
 "—" means not supported or not confirmed.
@@ -218,3 +224,9 @@ Settings are stored under `%LOCALAPPDATA%` in `IrograSM` (`IrograSM.Win8`, `Irog
 - Unofficial tool, not affiliated with Mojang Studios or Microsoft
 - This repository is for distribution only. The source code is not public
 - Discord Bot integration is for the developer only
+
+### License
+
+© 2026 tamami. All rights reserved.
+Free to use. Redistribution, modification and sale without permission are not allowed. See [LICENSE.txt](LICENSE.txt).
+Third-party software such as CmlLib, SharpZipLib, LZMA, Windows App SDK and .NET remains under its own licenses (see the `licenses` folder in the distributed files).

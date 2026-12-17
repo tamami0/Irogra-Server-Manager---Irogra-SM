@@ -59,7 +59,7 @@ Minecraft Java Editionのサーバーを、画面の操作で作成・管理で�
 | | Windows 10 / 11 | Windows 8 / 8.1（先行版） | Windows 7 |
 | --- | --- | --- | --- |
 | ビルド | 12.0 | 12.0 | 11.1 |
-| 画面 | WinUI 3 | WPF（Metro風） | WPF |
+| 画面 | WinUI 3 | WPF（Metro風） | WPF（Aero Glass） |
 | 必要なもの | 特になし | .NET Framework 4.6.1（8）/ 4.8（8.1） | SP1 64bit、.NET Framework 4.8 |
 | CPU・RAM監視 | ○ | ○ | × |
 | 過去ログのドラッグコピー | ○ | ○ | × |
@@ -68,6 +68,7 @@ Minecraft Java Editionのサーバーを、画面の操作で作成・管理で�
 | CurseForgeワールドのアプリ内検索（APIキー要） | ○ | × | ○ |
 
 Windows 10 / 11版は、Windows 11（マイカ）・Windows 10（アクリル）のデザインに加えて、Windows 8風・Windows 7風のデザインと、日本語・英語・関西弁の表記を選べます。
+Windows 7版は、OS本来のAero Glassで表示されます（Windows 10 / 11版のWindows 7風は再現デザインです）。
 
 > Windows 7版は動作確認済みです。**Windows 8 / 8.1版は、実機での動作確認をしていません。**
 > Windows 7 / 8 / 8.1 / 10は、Microsoftの通常サポートが終了しています。Windows 10は、拡張セキュリティ更新プログラム（ESU）に登録した場合のみ、2027年10月12日まで個人向けのセキュリティ更新を受けられます。
@@ -182,7 +183,7 @@ The screenshots show the Japanese interface of the Windows 10 / 11 edition.
 | | Windows 10 / 11 | Windows 8 / 8.1 (early version) | Windows 7 |
 | --- | --- | --- | --- |
 | Build | 12.0 | 12.0 | 11.1 |
-| UI | WinUI 3 | WPF (Metro style) | WPF |
+| UI | WinUI 3 | WPF (Metro style) | WPF (Aero Glass) |
 | Requirements | None | .NET Framework 4.6.1 (8) / 4.8 (8.1) | SP1 64-bit, .NET Framework 4.8 |
 | CPU / RAM monitor | Yes | Yes | No |
 | Drag to copy past logs | Yes | Yes | No |
@@ -191,6 +192,7 @@ The screenshots show the Japanese interface of the Windows 10 / 11 edition.
 | In-app CurseForge world search (API key) | Yes | No | Yes |
 
 The Windows 10 / 11 edition offers native Windows 11 (Mica) and Windows 10 (Acrylic) designs, plus Windows 8-style and Windows 7-style designs, with Japanese, Kansai dialect and English.
+The Windows 7 edition uses the native Aero Glass of the OS (the Windows 7-style design in the Windows 10 / 11 edition is a recreation).
 
 > The Windows 7 edition has been tested. **The Windows 8 / 8.1 editions have not been tested on real hardware.**
 > Microsoft has ended regular support for Windows 7, 8, 8.1 and 10. Windows 10 PCs enrolled in Extended Security Updates (ESU) get consumer security updates until October 12, 2027.
